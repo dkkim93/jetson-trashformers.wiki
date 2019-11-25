@@ -19,7 +19,7 @@ bash ./JetPack-L4T-XX-linux-x64.run
 ![jet2](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack2.png)
 
 * Enter your admin password
-* Select the L4T OS and any other packages you want
+* Select the L4T OS and any other packages you want. **Note: you don't need to install anything on host, and actually doing so might break your NVIDIA graphics drivers.**
 ![jet3](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack3.png)
 
 * After the download and installation are complete, close JetPack
